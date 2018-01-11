@@ -7,7 +7,4 @@ The musical surprise box
 
 "Video of the music box in action":https://youtu.be/_U1bI6Y6bsw
 
-*schematic/writing diagram
-How it’s all connected.
-
 "Materials Used":https://github.com/ckartchner/Music-Player/wiki/Materials-used
