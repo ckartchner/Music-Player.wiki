@@ -1,5 +1,5 @@
 ## Hardware changes to be made.
-**Problem:** When shaken, the box can flex causing the magnet and hall effect sensor to misalign resulting in the trigger audio playing.
+**Problem:** When shaken, the box can flex causing the magnet and hall effect sensor to misalign resulting in the trigger audio playing.  
 **Solution:** Replace cardboard box with more rigid enclosure. 
 
 **Problem:** Non-permanent wiring.  
