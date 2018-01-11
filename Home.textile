@@ -2,9 +2,6 @@ Welcome to the Music-Player wiki!
 
 !https://github.com/ckartchner/Music-Player/blob/master/imgs/FullSetup.JPG(A musical surprise)!
 
-*picture of player
-The musical surprise box
-
 "Video of the music box in action":https://youtu.be/_U1bI6Y6bsw
 
 "Materials Used":https://github.com/ckartchner/Music-Player/wiki/Materials-used
