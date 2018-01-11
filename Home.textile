@@ -9,4 +9,4 @@ The music box in action
 *schematic/writing diagram
 How it’s all connected.
 
-*Link to hardware used
+"Materials Used":https://github.com/ckartchner/Music-Player/wiki/Materials-used
