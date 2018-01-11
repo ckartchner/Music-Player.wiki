@@ -1,10 +1,11 @@
 Welcome to the Music-Player wiki!
 
+"A musical surprise":https://photos.app.goo.gl/A0TcqAum6RMouNv52
+
 *picture of player
 The musical surprise box
 
-*video of player in action
-The music box in action
+"Video of the music box in action":https://youtu.be/_U1bI6Y6bsw
 
 *schematic/writing diagram
 How it’s all connected.
