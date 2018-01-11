@@ -1,6 +1,6 @@
 Welcome to the Music-Player wiki!
 
-!https://photos.app.goo.gl/A0TcqAum6RMouNv52(A musical surprise)!
+!https://github.com/ckartchner/Music-Player/blob/master/imgs/FullSetup.JPG(A musical surprise)!
 
 *picture of player
 The musical surprise box
