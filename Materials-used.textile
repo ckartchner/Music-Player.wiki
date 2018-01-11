@@ -1,0 +1,31 @@
+**Overview**
+As with all projects, there are many ways to get the desired result. 
+I'm listing specific part details here for completeness.
+Many of the parts used in my implementation are things I already had laying around.
+I only used breadboards because I didn't have all the parts I needed to solder a more robust platform in time.
+Someday I'll ditch the breadboards, but for my needs the current wiring is pretty secure. 
+
+**Building blocks:**
+Microcontroller
+VS1053b
+5V power source
+Speaker
+Shake sensor
+Lid trigger sensor 
+
+**Specific Parts used:**
+Arduino Uno
+Arduino Uno protoshield
+"Adafruit VS1053b breakout board":https://www.adafruit.com/product/1381
+iM207 powered speaker
+18650 battery 
+18650 battery holder
+"Pololu 5V Step-Up/Step-Down Voltage Regulator S7V8F5":https://www.pololu.com/product/2123
+"LSM303D breakout board":https://www.pololu.com/product/2127
+MicroSD card
+SPDT switch (for powering on)
+Hall Effect sensor (for lid trigger)
+Magnet (other half of lid trigger)
+Small Pelican Case
+Mini Breadboard
+Wire, Solder, Perfboard
